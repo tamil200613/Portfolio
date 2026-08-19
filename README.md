@@ -123,5 +123,3 @@ npm run build
 ```
 
 ---
-
-© 2026 Tamilselvan A. All rights reserved.
