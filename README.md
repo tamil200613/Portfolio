@@ -1,13 +1,13 @@
 # Recruiter-Focused Personal Portfolio — Tamilselvan A
 
-A modern, professional, recruiter-focused personal portfolio website built for **Tamilselvan A**, a 3rd-year Computer Science and Engineering student at SRM Institute of Science and Technology, Ramapuram, Chennai.
+A modern, professional, recruiter-focused personal portfolio website built for **Tamilselvan A**, a 4th-year Computer Science and Engineering student at SRM Institute of Science and Technology, Ramapuram, Chennai.
 
 ---
 
 ## ⚡ Candidate Positioning
 - **Candidate Name:** Tamilselvan A
 - **Role:** Computer Science & Engineering Student | Python Developer | AI/ML Enthusiast | Full-Stack Developer
-- **Academic Standing:** 8.01 CGPA (3rd Year B.Tech CSE)
+- **Academic Standing:** 8.01 CGPA (4th Year B.Tech CSE)
 - **Primary Stack:** Python, Flask, Scikit-learn, TensorFlow/Keras, OpenCV, NLP, React, HTML5, CSS3, MySQL, Git/GitHub
 - **GitHub:** [https://github.com/tamil200613](https://github.com/tamil200613)
 - **LinkedIn:** [https://www.linkedin.com/in/tamilselvan-a-636935331](https://www.linkedin.com/in/tamilselvan-a-636935331)

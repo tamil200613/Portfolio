@@ -7,7 +7,7 @@ const snapshotItems = [
     icon: Award,
     stat: "8.01 CGPA",
     label: "Computer Science & Engineering",
-    desc: "SRM IST Ramapuram • 3rd Year",
+    desc: "SRM IST Ramapuram • 4th Year",
     accentColor: "#38bdf8",
     gradient: "linear-gradient(135deg, rgba(56, 189, 248, 0.15), rgba(56, 189, 248, 0.03))"
   },

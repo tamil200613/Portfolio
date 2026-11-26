@@ -250,7 +250,7 @@ export default function Hero() {
                     <p style={{ color: '#a855f7' }}>def __init__(self):</p>
                     <div style={{ paddingLeft: '1.25rem' }}>
                       <p><span style={{ color: '#e2e8f0' }}>self.name</span> = <span style={{ color: '#10b981' }}>"Tamilselvan A"</span></p>
-                      <p><span style={{ color: '#e2e8f0' }}>self.education</span> = <span style={{ color: '#10b981' }}>"B.Tech CSE (3rd Year)"</span></p>
+                      <p><span style={{ color: '#e2e8f0' }}>self.education</span> = <span style={{ color: '#10b981' }}>"B.Tech CSE (4th Year)"</span></p>
                       <p><span style={{ color: '#e2e8f0' }}>self.cgpa</span> = <span style={{ color: '#f59e0b' }}>8.01</span></p>
                       <p><span style={{ color: '#e2e8f0' }}>self.stack</span> = [<span style={{ color: '#10b981' }}>"Python"</span>, <span style={{ color: '#10b981' }}>"Flask"</span>, <span style={{ color: '#10b981' }}>"AI/ML"</span>, <span style={{ color: '#10b981' }}>"React"</span>]</p>
                       <p><span style={{ color: '#e2e8f0' }}>self.aiml_focus</span> = [<span style={{ color: '#10b981' }}>"NLP"</span>, <span style={{ color: '#10b981' }}>"Computer Vision"</span>]</p>
