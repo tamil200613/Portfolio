@@ -18,6 +18,8 @@ export const skillCategories = [
       { name: "TensorFlow", level: "Deep Learning", highlight: true },
       { name: "Keras", level: "Neural Networks", highlight: true },
       { name: "NLP", level: "Text & Token Analysis", highlight: true },
+      { name: "LangChain", level: "Text Retrieval (NIC Internship)", highlight: true },
+      { name: "OCR", level: "Text from PDFs & Images", highlight: true },
       { name: "Machine Learning", level: "Supervised/Unsupervised", highlight: true },
       { name: "Computer Vision", level: "OpenCV & CNNs", highlight: true }
     ]
@@ -79,7 +81,7 @@ export const focusAreas = [
   {
     title: "Machine Learning",
     icon: "TrendingUp",
-    desc: "Training predictive models, evaluating accuracy, and deploying ML backend endpoints."
+    desc: "Extracting text from PDFs and images, parsing skills, and evaluating ATS resume-job matching using NLP."
   },
   {
     title: "Natural Language Processing",

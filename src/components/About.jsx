@@ -106,7 +106,7 @@ export default function About() {
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', paddingBottom: '0.5rem', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
                     <span style={{ color: '#94a3b8' }}>Degree:</span>
-                    <span style={{ color: '#f8fafc', fontWeight: '600' }}>B.Tech CSE (3rd Year)</span>
+                    <span style={{ color: '#f8fafc', fontWeight: '600' }}>B.Tech CSE (4th Year)</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', paddingBottom: '0.5rem', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
                     <span style={{ color: '#94a3b8' }}>Institution:</span>

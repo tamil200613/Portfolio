@@ -14,9 +14,9 @@ export default function Experience() {
             <Briefcase size={14} />
             <span>Practical Background</span>
           </div>
-          <h2 className="section-title">Experience & Training</h2>
+          <h2 className="section-title">Experience</h2>
           <p className="section-subtitle">
-            Hands-on technical implementation, academic projects, and software engineering practical work.
+            Hands-on industry experience gained through internship work.
           </p>
         </div>
 
