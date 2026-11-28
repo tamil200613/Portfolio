@@ -14,6 +14,7 @@ export default function Contact() {
   const [errors, setErrors] = useState({});
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   const validate = () => {
     const newErrors = {};
@@ -45,44 +46,39 @@ export default function Contact() {
   };
 
   const handleSubmit = async (e) => {
-    e.preventDefault();
-    const validationErrors = validate();
-    if (Object.keys(validationErrors).length > 0) {
-      setErrors(validationErrors);
-      return;
-    }
+  e.preventDefault();
+  const validationErrors = validate();
+  if (Object.keys(validationErrors).length > 0) {
+    setErrors(validationErrors);
+    return;
+  }
 
-    setIsSubmitting(true);
-    try {
-      const response = await fetch('http://127.0.0.1:5000/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData)
-      });
-      if (response.ok) {
-        setIsSubmitting(false);
-        setIsSubmitted(true);
-        setFormData({ name: '', email: '', subject: '', message: '' });
-        setErrors({});
-      } else {
-        // Fallback to client handler if server endpoint is offline
-        setTimeout(() => {
-          setIsSubmitting(false);
-          setIsSubmitted(true);
-          setFormData({ name: '', email: '', subject: '', message: '' });
-          setErrors({});
-        }, 800);
-      }
-    } catch (err) {
-      // Fallback graceful client handler
-      setTimeout(() => {
-        setIsSubmitting(false);
-        setIsSubmitted(true);
-        setFormData({ name: '', email: '', subject: '', message: '' });
-        setErrors({});
-      }, 800);
+  setIsSubmitting(true);
+  setSubmitError('');
+  try {
+    const response = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: '424b3c5b-8c88-4dd3-83dc-c87e5c0d250f',
+        from_name: 'Portfolio Website',
+        ...formData
+      })
+    });
+    const result = await response.json();
+    if (result.success) {
+      setIsSubmitted(true);
+      setFormData({ name: '', email: '', subject: '', message: '' });
+      setErrors({});
+    } else {
+      setSubmitError('Could not send your message. Please try again or email me directly.');
     }
-  };
+  } catch (err) {
+    setSubmitError('Could not send your message. Please try again or email me directly.');
+  } finally {
+    setIsSubmitting(false);
+  }
+};
 
   return (
     <section id="contact" className="section">
@@ -456,7 +452,11 @@ export default function Contact() {
                       </div>
                     )}
                   </div>
-
+{submitError && (
+  <div style={{ fontSize: '0.85rem', color: '#ef4444', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+    <AlertCircle size={14} /> {submitError}
+  </div>
+)}
                   <button
                     type="submit"
                     disabled={isSubmitting}
